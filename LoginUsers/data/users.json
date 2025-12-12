@@ -1,0 +1,17 @@
+[ {
+  "id" : "9d372924-c109-40f8-ac26-8f162da658d8",
+  "username" : "student1",
+  "email" : "student1@example.com",
+  "passwordHash" : "$2a$10$tDzr1wTwFA1yIn8CriiOIOzMT79Tq1Ht56T6Pdi/nghL5xhVKO3oC",
+  "roles" : [ "USER" ],
+  "createdAt" : "2025-11-19T15:25:14.420157Z",
+  "enabled" : true
+}, {
+  "id" : "1d104795-8cb1-4185-91f6-f2d08944d0a3",
+  "username" : "one",
+  "email" : "email@gmail.com",
+  "passwordHash" : "$2a$10$.Dvp8ebnmDH.qeAb4ZncZ.Kq8vYKiTVsWSDbpo7RwRbJg7hkluCmC",
+  "roles" : [ "USER" ],
+  "createdAt" : "2025-11-19T15:24:00.776996Z",
+  "enabled" : true
+} ]
